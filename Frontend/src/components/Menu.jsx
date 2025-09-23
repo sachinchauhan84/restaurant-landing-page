@@ -7,8 +7,8 @@ export default function MenuCarousel() {
     { image: "/dish3.jpg", name: "Grilled Salmon", description: "Fresh Atlantic salmon with lemon butter." },
     { image: "/dish4.jpg", name: "Steak Royale", description: "Premium steak served with red wine sauce." },
     { image: "/dish5.jpg", name: "Chicken Curry", description: "Spicy chicken curry with fresh herbs." },
-    { image: "/dish6.jpg", name: "Pasta Alfredo", description: "Creamy pasta served with parmesan." },
-    { image: "/dish7.jpg", name: "Veggie Delight", description: "Healthy mix of grilled seasonal veggies." },
+    { image: "/Dish2.jpg", name: "Pasta Alfredo", description: "Creamy pasta served with parmesan." },
+    { image: "/Dish1.jpg", name: "Veggie Delight", description: "Healthy mix of grilled seasonal veggies." },
   ];
 
   const [startIndex, setStartIndex] = useState(0);
